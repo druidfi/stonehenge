@@ -1,4 +1,4 @@
-ARG MAILPIT_VERSION=1.34.0
+ARG MAILPIT_VERSION=1.34.1
 
 #
 # Mailpit binary
